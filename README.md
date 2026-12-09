@@ -4,6 +4,8 @@ my rice and dotfiles(current)
 
 DWL rice. DWL is open-source and very cross-platform Windows Manager(except Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
 
+_(Rice including Russian and English keyboard layouts)_
+
 # Dependencies
 - install any Display Manager btw, i use SDDM, you can use any other
 ## DWL
@@ -86,6 +88,21 @@ doas mkdir /usr/share/icons && doas mkdir /usr/share/icons/default # if they don
 doas cp ~/chess-rice-dotfiles/usr/share/icons/default/index.theme /usr/share/icons/default/index.theme
 doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
 ```
+# Keybindings
+- MODKEY = Win/Super/Meta
+- MODKEY + Shift + Enter = opens kitty
+- MODKEY + b = opens fuzzel
+- MODKEY + j/l = resize windows
+- MODKEY + Enter = change window array
+- MODKEY + Shift + F = Tile Window
+- MODKEY + t = Default Tile
+- MODKEY + m = Monocle Tile
+- RIGHT_CONTROL = Changing keyboard layout
+- MODKEY + Shift + Q = Quit DWL
+
+# !!!WARNING!!!
+Don't forget do configure your monitors through `monres[]` in `~/dwl/config.h` and wlr-randr options through `~/.config/dwl/autostart.sh`
+
 ## Enjoy my rice!
 
 Do not blame me — this is my own rice, running on the linux-lts kernel, and it works perfectly.
