@@ -101,7 +101,7 @@ doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
 - MODKEY + Shift + Q = Quit DWL
 
 # !!!WARNING!!!
-Don't forget do configure your monitors through `monres[]` in `~/dwl/config.h` and wlr-randr options through `~/.config/dwl/autostart.sh`
+Don't forget to configure your monitors through `monres[]` in `~/dwl/config.h` and wlr-randr options through `~/.config/dwl/autostart.sh`
 
 ## Enjoy my rice!
 
