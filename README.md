@@ -44,7 +44,7 @@ git clone https://codeberg.org/dwl/dwl.git
 ```
 install dependencies and required by rice programs
 ```
-sudo pacman -S doas wlroots0.20 wayland wayland-protocols libinput base-devel libxcb libxcb-wm xwayland kitty fuzzel swaybg waybar wlr-randr pipewire pipewire-pulse wireplumber xdg-desktop-portal xdg-desktop-portal-wlr fastfetch
+sudo pacman -S doas grim slurp wlroots0.20 wayland wayland-protocols libinput base-devel libxcb libxcb-wm xwayland kitty fuzzel swaybg waybar wlr-randr pipewire pipewire-pulse wireplumber xdg-desktop-portal xdg-desktop-portal-wlr fastfetch
 systemctl --user enable --now pipewire pipewire-pulse wireplumber
 ```
 clone this repo
