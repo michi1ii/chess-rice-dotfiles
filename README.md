@@ -1,2 +1,90 @@
 # chess-rice-dotfiles
 my rice and dotfiles(current)
+
+
+DWL rice. DWL is open-source and very cross-platform Windows Manager(except Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
+
+# Dependencies
+- install any Display Manager btw, i use SDDM, you can use any other
+## DWL
+- wlroots0.20
+- wayland
+- wayland-protocols
+- libinput
+- base-devel
+- libxcb
+- libxcb-wm
+- xwayland
+- xdg-desktop-portal
+- xdg-desktop-portal-wlr
+
+## Required programs
+- kitty
+- grim
+- slurp
+- doas
+- fuzzel
+- swaybg
+- waybar
+- wlr-randr
+- pipewire
+- pipewire-pulse
+- wireplumber
+- wayfreeze-git (AUR)
+- fastfetch
+
+# Build
+clone dwl's repo
+```
+git clone https://codeberg.org/dwl/dwl.git
+```
+install dependencies and required by rice programs
+```
+sudo pacman -S doas wlroots0.20 wayland wayland-protocols libinput base-devel libxcb libxcb-wm xwayland kitty fuzzel swaybg waybar wlr-randr pipewire pipewire-pulse wireplumber xdg-desktop-portal xdg-desktop-portal-wlr fastfetch
+systemctl --user enable --now pipewire pipewire-pulse wireplumber
+```
+clone this repo
+```
+git clone https://github.com/michi1ii/chess-rice-dotfiles.git
+```
+copy dwl files
+```
+cd ~/chess-rice-dotfiles
+cp ./config.h ./config.mk ./dwl.c ./dwl.desktop ~/dwl/
+```
+install yay and wayfreeze-git
+```
+cd ~
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+yay -S wayfreeze-git
+```
+create doas config and copy .bashrc
+```
+sudo tee /etc/doas.conf > /dev/null << EOF
+permit persist :wheel
+EOF
+cp ~/chess-rice-dotfiles/.bashrc ~/
+source ~/.bashrc
+```
+_(now pacman have alias 'apk', systemctl alias 'dinitctl', sudo blocked from direct use, use doas instead, and new prompt. copy your previous .bashrc into other directory before replace.)_
+copy wallpaper, and copy configs from repo
+```
+cp ~/chess-rice-dotfiles/wlp.png ~/Pictures/
+cp ~/chess-rice-dotfiles/.config/* ~/.config/
+```
+compile dwl
+```
+cd dwl
+make && doas make install
+```
+## Enjoy my rice!
+
+Do not blame me — this is my own rice, running on the linux-lts kernel, and it works perfectly.
+If you encounter any problems, ask an AI or a Linux-savvy friend — but be careful.
+
+Love ya!
+
+_(If you got Linux yesterday, feel free to move along: DWL/DWM are advanced-user-only,
+because the config is plain C and you build it from source.)_
