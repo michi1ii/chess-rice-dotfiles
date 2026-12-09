@@ -93,7 +93,7 @@ doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
 - MODKEY + Shift + Enter = opens kitty
 - MODKEY + b = opens fuzzel
 - MODKEY + j/l = resize windows
-- MODKEY + Enter = change window array
+- MODKEY + Enter = swap windows
 - MODKEY + Shift + F = Tile Window
 - MODKEY + t = Default Tile
 - MODKEY + m = Monocle Tile
