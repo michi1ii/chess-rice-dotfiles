@@ -72,7 +72,7 @@ _(now pacman have alias 'apk', systemctl alias 'dinitctl', sudo blocked from dir
 copy wallpaper, and copy configs from repo
 ```
 cp ~/chess-rice-dotfiles/wlp.png ~/Pictures/
-cp ~/chess-rice-dotfiles/.config/* ~/.config/
+cp ~/chess-rice-dotfiles/config/* ~/.config/
 ```
 compile dwl
 ```
@@ -81,6 +81,7 @@ make && doas make install
 ```
 install and apply cursors
 ```
+doas mkdir /usr/share/icons && doas mkdir /usr/share/icons/default # if they don't exist
 doas cp ~/chess-rice-dotfiles/usr/share/icons/default/index.theme /usr/share/icons/default/index.theme
 doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
 ```
