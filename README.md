@@ -72,7 +72,7 @@ _(now pacman have alias 'apk', systemctl alias 'dinitctl', sudo blocked from dir
 copy wallpaper, and copy configs from repo
 ```
 cp ~/chess-rice-dotfiles/wlp.png ~/Pictures/
-cp ~/chess-rice-dotfiles/config/* ~/.config/
+cp -r ~/chess-rice-dotfiles/config/* ~/.config/
 ```
 compile dwl
 ```
