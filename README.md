@@ -1,6 +1,6 @@
 # chess-rice-dotfiles
 my rice and dotfiles(current)
-
+this configuration is latest for DWL with wlroots0.20.
 
 DWL rice. DWL is open-source and very cross-platform Windows Manager(except Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
 
