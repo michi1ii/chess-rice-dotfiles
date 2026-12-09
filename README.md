@@ -19,6 +19,7 @@ _(Rice including Russian and English keyboard layouts)_
 - xwayland
 - xdg-desktop-portal
 - xdg-desktop-portal-wlr
+- wl-clipboard
 
 ## Required programs
 - kitty
@@ -91,12 +92,13 @@ doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
 # Keybindings
 - MODKEY = Win/Super/Meta
 - MODKEY + Shift + Enter = opens kitty
+- Print = Screenshot Selected Zone and putting it into clipboard
 - MODKEY + b = opens fuzzel
 - MODKEY + j/l = resize windows
 - MODKEY + Enter = swap windows
 - MODKEY + Shift + F = Tile Window
-- MODKEY + t = Default Tile
-- MODKEY + m = Monocle Tile
+- MODKEY + t = Tile layout
+- MODKEY + m = Monocle Layout
 - RIGHT_CONTROL = Changing keyboard layout
 - MODKEY + Shift + Q = Quit DWL
 
