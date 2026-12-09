@@ -68,7 +68,7 @@ create doas config and copy .bashrc
 sudo tee /etc/doas.conf > /dev/null << EOF
 permit persist :wheel
 EOF
-cp ~/chess-rice-dotfiles/.bashrc ~/
+cp ~/chess-rice-dotfiles/bashrc ~/.bashrc
 source ~/.bashrc
 ```
 _(now pacman have alias 'apk', systemctl alias 'dinitctl', sudo blocked from direct use, use doas instead, and new prompt. copy your previous .bashrc into other directory before replace.)_
