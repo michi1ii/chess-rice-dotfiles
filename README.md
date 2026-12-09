@@ -71,6 +71,7 @@ source ~/.bashrc
 _(now pacman have alias 'apk', systemctl alias 'dinitctl', sudo blocked from direct use, use doas instead, and new prompt. copy your previous .bashrc into other directory before replace.)_
 copy wallpaper, and copy configs from repo
 ```
+mkdir ~/Pictures # if don't exist
 cp ~/chess-rice-dotfiles/wlp.png ~/Pictures/
 cp -r ~/chess-rice-dotfiles/config/* ~/.config/
 ```
