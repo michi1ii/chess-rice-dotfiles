@@ -79,6 +79,11 @@ compile dwl
 cd dwl
 make && doas make install
 ```
+install and apply cursors
+```
+doas cp ~/chess-rice-dotfiles/usr/share/icons/default/index.theme /usr/share/icons/default/index.theme
+doas cp -r ~/chess-rice-dotfiles/usr/share/icons/chess /usr/share/icons/
+```
 ## Enjoy my rice!
 
 Do not blame me — this is my own rice, running on the linux-lts kernel, and it works perfectly.
