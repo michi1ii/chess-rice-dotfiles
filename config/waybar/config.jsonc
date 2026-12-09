@@ -1,0 +1,92 @@
+//
+// config.jsonc
+//
+{
+    "layer": "top",
+    "position": "top",
+    "height": 26,
+    "spacing": 0,
+
+    // Расположение модулей
+    "modules-left": [
+        "custom/prompt",
+        "dwl/tags",
+        "dwl/layout"
+    ],
+    "modules-center": [
+        "dwl/window"
+    ],
+        // Добавь модуль в правый блок
+    "modules-right": [
+        "wireplumber",
+        "network",
+        "cpu",
+        "memory",
+        "clock",
+        "tray"
+    ],
+
+    // Настройки модуля громкости
+    "wireplumber": {
+        "format": "VOL: {volume}%",
+        "format-muted": "VOL: MUTE",
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol",
+        "tooltip": false
+    },
+
+    // Приглашение в начале панели
+    "custom/prompt": {
+        "format": "dwl@sys:~#",
+        "tooltip": false
+    },
+
+    // Воркспейсы (теги) dwl
+    "dwl/tags": {
+        "num-tags": 9
+    },
+
+    // Текущий режим раскладки (tile, monocle, float)
+    "dwl/layout": {
+        "format": "[{}]"
+    },
+
+    // Заголовок активного окна
+    "dwl/window": {
+        "format": "{}",
+        "max-length": 45
+    },
+
+    // Текстовый статус сети (без IP и эмодзи)
+    "network": {
+        "format-wifi": "NET: WIFI ({signalStrength}%)",
+        "format-ethernet": "NET: ETH",
+        "format-disconnected": "NET: DOWN",
+        "tooltip-format": "{ifname}: {essid}"
+    },
+
+    // Нагрузка на процессор
+    "cpu": {
+        "interval": 2,
+        "format": "CPU: {usage}%"
+    },
+
+    // Оперативная память
+    "memory": {
+        "interval": 2,
+        "format": "RAM: {used:0.1f}G"
+    },
+
+    // Время и дата
+    "clock": {
+        "format": "{:%H:%M | %d.%m}",
+        "tooltip-format": "{:%Y-%m-%d %A}"
+    },
+
+    // Системный трей (сюда упадет nm-applet)
+    "tray": {
+        "icon-size": 14,
+        "spacing": 8
+    }
+}

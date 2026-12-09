@@ -1,0 +1,6 @@
+[screencast]
+max_fps=60
+exec_before=
+exec_after=
+chooser_type=dmenu
+chooser_cmd=fuzzel --dmenu

@@ -1,0 +1,86 @@
+/**/
+/* style.css — Chess.com Dark & Brilliant Move (!!) */
+/**/
+* {
+    border: none;
+    border-radius: 0;
+    /* Любой твой любимый моноширинный шрифт */
+    font-family: "JetBrains Mono", "Terminus", "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #161512;
+    border-bottom: 1px solid #3d3b37;
+    color: #e8e6e3;
+}
+
+/* Левый блок: терминальное приглашение */
+#custom-prompt {
+    color: #27c2a3;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Теги (воркспейсы) dwl */
+#tags button {
+    padding: 0 6px;
+    background-color: transparent;
+    color: #7a7772;
+}
+
+#tags button.occupied {
+    color: #ffffff;
+}
+
+#tags button.focused {
+    background-color: #27c2a3;
+    color: #161512;
+    font-weight: bold;
+}
+
+#tags button.urgent {
+    background-color: #ca3431;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#layout {
+    color: #9e9b95;
+    padding: 0 8px;
+}
+
+/* Центральный блок: заголовок окна */
+#window {
+    color: #b8b5ae;
+}
+
+/* Правый блок: системные метрики с разделителями */
+#network,
+#cpu,
+#memory,
+#clock,
+#tray {
+    padding: 0 10px;
+    border-left: 1px solid #3d3b37;
+}
+
+#network.disconnected {
+    color: #ca3431;
+    font-weight: bold;
+}
+
+#cpu.critical,
+#memory.critical {
+    color: #ca3431;
+}
+
+#clock {
+    color: #27c2a3;
+    font-weight: bold;
+}
+
+#tray {
+    padding-right: 12px;
+}
