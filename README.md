@@ -3,7 +3,7 @@ my rice and dotfiles(current)
 
 this configuration is latest for DWL with wlroots0.20.
 
-DWL rice. DWL is open-source and very cross-platform Windows Manager(except Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
+DWL rice. DWL is open-source and very cross-platform Window Manager(except Microsoft Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
 
 _(Rice including Russian and English keyboard layouts)_
 
