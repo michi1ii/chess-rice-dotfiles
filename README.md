@@ -3,7 +3,7 @@ my rice idea and dotfiles
 
 currently you can replace your .bashrc with my own, but i recently switched to mksh R59 with .mkshrc.
 
-this configuration is latest for DWL with wlroots0.20.
+this configuration is latest for DWL main-branch with wlroots0.20.
 
 DWL rice. DWL is open-source and very cross-platform Window Manager(except Microsoft Windows) and fork of DWM for Linux/Unix-like Operating Systems. DWM is X11-only WM, DWL is its Wayland counterpart.
 
