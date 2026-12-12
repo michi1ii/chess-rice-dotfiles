@@ -1,4 +1,5 @@
 # chess-rice-dotfiles
+
 my rice idea and dotfiles
 currently you can replace your .bashrc with my own, but i recently switched to mksh R59 with .mkshrc.
 
