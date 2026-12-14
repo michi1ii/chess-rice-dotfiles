@@ -18,8 +18,8 @@ _(Rice including Russian and English keyboard layouts)_
 - libinput
 - base-devel
 - libxcb
-- libxcb-wm
-- xwayland
+- xcb-util-wm
+- xorg-xwayland
 - xdg-desktop-portal
 - xdg-desktop-portal-wlr
 - wl-clipboard
