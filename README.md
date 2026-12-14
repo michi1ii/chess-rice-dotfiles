@@ -3,7 +3,7 @@ my rice idea and dotfiles
 
 currently you can replace your .bashrc with my own, but i recently switched to mksh R59 with .mkshrc.
 
-currently i do not use this rice, i changed to other.
+currently this dwl rice is outdated. i have updated my dwl with ipc.patch and completely different rice.
 
 this configuration is latest for DWL main-branch with wlroots0.20.
 
